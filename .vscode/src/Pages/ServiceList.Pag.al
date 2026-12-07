@@ -78,6 +78,14 @@ page 50112 "Service Lists"
         end;
     end;
 
+    trigger OnOpenPage()
+    var
+        ServiceStartDate: Date;
+    begin
+        ServiceStartDate := WorkDate();
+        Rec.SetFilter("From Date", '<=%1', ServiceStartDate);
+    end;
+
     var
         Text001: Label 'Deleting service orders is strictly prohibited in this system for security reasons!';
 }

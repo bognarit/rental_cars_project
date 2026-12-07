@@ -36,6 +36,10 @@ page 50109 "Car Card Lines"
                     ApplicationArea = All;
                     Editable = IsLineEditable;
                 }
+                field("Last Service Mileage"; Rec."Last Service Mileage")
+                {
+                    ApplicationArea = All;
+                }
                 field("Transmission Type"; Rec."Transmission Type")
                 {
                     ApplicationArea = All;
@@ -55,6 +59,26 @@ page 50109 "Car Card Lines"
         }
     }
 
+    actions
+    {
+        area(Processing)
+        {
+            action(LastServiceMileage)
+            {
+                ApplicationArea = All;
+                Caption = 'Last Service Mileage';
+                Image = ServiceLines;
+
+                trigger OnAction()
+                var
+                    ServiceControlMgt: Codeunit "Service Control Management";
+                begin
+                    ServiceControlMgt.SendCarToService(Rec);
+                end;
+            }
+        }
+    }
+
     trigger OnNewRecord(BelowxRec: Boolean)
     begin
         IsLineEditable := true;
@@ -66,7 +90,6 @@ page 50109 "Car Card Lines"
             IsLineEditable := true
         else
             IsLineEditable := false
-
     end;
 
     var

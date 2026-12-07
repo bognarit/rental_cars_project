@@ -107,7 +107,7 @@ page 50115 "Service Card"
                 PromotedIsBig = true;
                 PromotedOnly = true;
                 Image = Close;
-                Enabled = (Rec.Status = Rec.Status::Service);
+                Enabled = (Rec.Status = Rec.Status::Service) and (Rec."Rental No." <> 'INTERN-SERVICE');
 
                 trigger OnAction()
                 var
@@ -118,7 +118,26 @@ page 50115 "Service Card"
                     IsLinesEditable := false;
                     CurrPage.Update(false);
                 end;
+            }
+            action(CompleteService)
+            {
+                ApplicationArea = All;
+                Caption = 'Complete Service';
+                Promoted = true;
+                PromotedCategory = Process;
+                PromotedIsBig = true;
+                PromotedOnly = true;
+                Image = Completed;
+                Enabled = (Rec.Status = Rec.Status::Service) and (Rec."Rental No." = 'INTERN-SERVICE');
 
+                trigger OnAction()
+                var
+                    ServiceControlMgt: Codeunit "Service Control Management";
+                begin
+                    ServiceControlMgt.CompleteService(Rec);
+                    IsLinesEditable := false;
+                    CurrPage.Update(false);
+                end;
             }
             action(CancelAndReopen)
             {

@@ -43,6 +43,11 @@ table 50105 "Car Card Lines"
             Caption = 'Car Status';
             Editable = false;
         }
+        field(10; "Last Service Mileage"; Integer)
+        {
+            Caption = 'Last Service Mileage(km)';
+            Editable = false;
+        }
     }
 
     keys

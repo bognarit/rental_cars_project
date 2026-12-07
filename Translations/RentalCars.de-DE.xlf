@@ -63,6 +63,12 @@
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Table Car Card Lines - Field Fuel Type - Property Caption</note>
         </trans-unit>
+        <trans-unit id="Table 15449683 - Field 858040131 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Last Service Mileage(km)</source>
+          <target>Kilometerstand bei letztem Service</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Car Card Lines - Field Last Service Mileage - Property Caption</note>
+        </trans-unit>
         <trans-unit id="Table 15449683 - Field 3320823955 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Line No.</source>
           <target>Zeilennr.</target>
@@ -1329,6 +1335,18 @@
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Rental Management - NamedType Text006Err</note>
         </trans-unit>
+        <trans-unit id="Codeunit 739704395 - NamedType 3114637384" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The Service has been closed.</source>
+          <target>Das Service wurde abgeschlossen.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Service Control Management - NamedType Text001</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 739704395 - NamedType 2316870939" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Please fill 'To Date' and 'Cost' fields!</source>
+          <target>Bitte füllen Sie die Felder 'Enddatum' und 'Kosten' aus!</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Service Control Management - NamedType Text001Err</note>
+        </trans-unit>
         <trans-unit id="Codeunit 1284549866 - NamedType 3114637384" size-unit="char" translate="yes" xml:space="preserve">
           <source>The Service has been closed.</source>
           <target>Das Service wurde abgeschlossen.</target>
@@ -1508,6 +1526,12 @@
           <target>Wagenzeilen</target>
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Page Car Card Lines - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 15449683 - Action 948448315 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Last Service Mileage</source>
+          <target>Kilometerstand bei letztem Service</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Car Card Lines - Action LastServiceMileage - Property Caption</note>
         </trans-unit>
         <trans-unit id="Page 1683398134 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Car List</source>
@@ -2067,6 +2091,12 @@
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Page Service Card - Action CloseService - Property Caption</note>
         </trans-unit>
+        <trans-unit id="Page 2833564323 - Action 3566236656 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Complete Service</source>
+          <target>Service abschließen</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Service Card - Action CompleteService - Property Caption</note>
+        </trans-unit>
         <trans-unit id="Page 3297013664 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Service Lines</source>
           <target>Servicezeilen</target>
@@ -2084,6 +2114,30 @@
           <target>Drucken</target>
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Page Service Card Lines - Action Print - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2636517112 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Service Date Selector</source>
+          <target>Servicedatum auswählen</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Service Date Selector - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2636517112 - NamedType 2316870939" size-unit="char" translate="yes" xml:space="preserve">
+          <source>You cannot choose an earlier date. Please choose another date!</source>
+          <target>Sie können ein früheres Datum nicht wählen. Bitte wählen Sie ein anderes Datum!</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Service Date Selector - NamedType Text001Err</note>
+        </trans-unit>
+        <trans-unit id="Page 2636517112 - NamedType 1858590414" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Service operations cannot be scheduled on weekends (%1 is a weekend day). Please select a weekday.</source>
+          <target>Servicearbeiten können nicht am Wochenende geplant werden (%1 ist ein Wochenendtag). Bitte wählen Sie einen Arbeitsag.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Service Date Selector - NamedType Text002Err</note>
+        </trans-unit>
+        <trans-unit id="Page 2636517112 - Control 1695033835 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Service Start Date</source>
+          <target>Service-Startdatum</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Service Date Selector - Control ServiceStartDate - Property Caption</note>
         </trans-unit>
         <trans-unit id="Page 4085664776 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Service List</source>
