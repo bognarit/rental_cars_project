@@ -1335,6 +1335,12 @@
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Rental Management - NamedType Text006Err</note>
         </trans-unit>
+        <trans-unit id="Codeunit 634487479 - NamedType 3114637384" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Service due for Vehicle %1 - Reg. Nos.: %2</source>
+          <target>Service fällig für Fahrzeug %1 - Kennzeichen: %2</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Rental Notification Mgt. - NamedType Text001</note>
+        </trans-unit>
         <trans-unit id="Codeunit 739704395 - NamedType 3114637384" size-unit="char" translate="yes" xml:space="preserve">
           <source>The Service has been closed.</source>
           <target>Das Service wurde abgeschlossen.</target>
@@ -2150,6 +2156,12 @@
           <target>Das Löschen von Werkstattaufträgen ist in diesem System aus Sicherheitsgründen absolut verboten!</target>
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Page Service Lists - NamedType Text001</note>
+        </trans-unit>
+        <trans-unit id="Page 4085664776 - Action 4162113077 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Show All Scheduled</source>
+          <target>Alle geplanten anzeigen</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Service Lists - Action ShowAllScheduled - Property Caption</note>
         </trans-unit>
         <trans-unit id="Report 2487714733 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Closed Rental Invoices</source>

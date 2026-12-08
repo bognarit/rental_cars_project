@@ -1113,6 +1113,11 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Rental Management - NamedType Text006Err</note>
         </trans-unit>
+        <trans-unit id="Codeunit 634487479 - NamedType 3114637384" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Service due for Vehicle %1 - Reg. Nos.: %2</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Rental Notification Mgt. - NamedType Text001</note>
+        </trans-unit>
         <trans-unit id="Codeunit 739704395 - NamedType 3114637384" size-unit="char" translate="yes" xml:space="preserve">
           <source>The Service has been closed.</source>
           <note from="Developer" annotates="general" priority="2"></note>
@@ -1792,6 +1797,11 @@
           <source>Deleting service orders is strictly prohibited in this system for security reasons!</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page Service Lists - NamedType Text001</note>
+        </trans-unit>
+        <trans-unit id="Page 4085664776 - Action 4162113077 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Show All Scheduled</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Service Lists - Action ShowAllScheduled - Property Caption</note>
         </trans-unit>
         <trans-unit id="Report 2487714733 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Closed Rental Invoices</source>

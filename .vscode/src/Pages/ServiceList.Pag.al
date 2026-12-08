@@ -58,6 +58,29 @@ page 50112 "Service Lists"
         }
     }
 
+    actions
+    {
+        area(Processing)
+        {
+            action(ShowAllScheduled)
+            {
+                ApplicationArea = All;
+                Caption = 'Show All Scheduled';
+                Image = AllLines;
+                Promoted = true;
+                PromotedCategory = Process;
+
+                trigger OnAction()
+                begin
+                    Rec.FilterGroup(2);
+                    Rec.SetRange("From Date");
+                    Rec.FilterGroup(0);
+                    CurrPage.Update(false);
+                end;
+            }
+        }
+    }
+
     trigger OnDeleteRecord(): Boolean
     begin
         Message(Text001);
@@ -82,8 +105,10 @@ page 50112 "Service Lists"
     var
         ServiceStartDate: Date;
     begin
-        ServiceStartDate := WorkDate();
+        ServiceStartDate := Today();
+        Rec.FilterGroup(2);
         Rec.SetFilter("From Date", '<=%1', ServiceStartDate);
+        Rec.FilterGroup(0);
     end;
 
     var

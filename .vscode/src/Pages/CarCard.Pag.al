@@ -107,6 +107,13 @@ page 50108 "Car Card"
         }
     }
 
+    trigger OnAfterGetCurrRecord()
+    var
+        RentalNotificationMgt: Codeunit "Rental Notification Mgt.";
+    begin
+        RentalNotificationMgt.CheckCarServiceMileage(Rec."No.");
+    end;
+
     trigger OnNewRecord(BelowxRec: Boolean)
     var
         NoSeries: Codeunit "No. Series";
