@@ -3,6 +3,7 @@ codeunit 50120 "Rental Notification Mgt."
     procedure CheckCarServiceMileage(CarNo: Code[20])
     var
         CarLine: Record "Car Card Lines";
+        RegNoBuilder: TextBuilder;
         ServiceNotification: Notification;
     begin
         CarLine.SetRange("No.", CarNo);
@@ -24,17 +25,6 @@ codeunit 50120 "Rental Notification Mgt."
         end;
     end;
 
-    procedure OpenCarCardAction(ServiceNotification: Notification)
     var
-        Car: Record Car;
-        CarNo: Code[20];
-    begin
-        CarNo := CopyStr(ServiceNotification.GetData('CarNo'), 1, MaxStrLen(Car."No."));
-        if Car.Get(CarNo) then
-            Page.Run(Page::"Car Card", Car);
-    end;
-
-    var
-        RegNoBuilder: TextBuilder;
         Text001: Label 'Service due for Vehicle %1 - Reg. Nos.: %2';
 }
