@@ -1283,6 +1283,11 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page Car Card Lines - Action LastServiceMileage - Property Caption</note>
         </trans-unit>
+        <trans-unit id="Page 1820697285 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Car Card Lines Lookup</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Car Card Lines Lookup - Property Caption</note>
+        </trans-unit>
         <trans-unit id="Page 1683398134 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Car List</source>
           <note from="Developer" annotates="general" priority="2"></note>
@@ -1447,6 +1452,141 @@
           <source>Deleting monthly settlement is strictly prohibited in this system for security reasons!</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page Monthly Settlements - NamedType Text001</note>
+        </trans-unit>
+        <trans-unit id="Page 1928650609 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>New Rental Wizard</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page New Rental Wizard - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1928650609 - Control 1121962313 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source></source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page New Rental Wizard - Control StandardBanner - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1928650609 - Control 3227424855 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Step 1: Select Dispatcher and Renter</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page New Rental Wizard - Control WelcomeGroup - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1928650609 - Control 7324748 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Dispatcher Name</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page New Rental Wizard - Control DispatcherName - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1928650609 - Control 734658498 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Dispatcher No.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page New Rental Wizard - Control DispatcherNo - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1928650609 - Control 2192689455 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Renter Name</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page New Rental Wizard - Control RenterName - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1928650609 - Control 3393294493 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Renter No.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page New Rental Wizard - Control RenterNo - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1928650609 - Control 4219802188 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Step 2: Rental Car and Period</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page New Rental Wizard - Control DatesGroup - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1928650609 - Control 1754748587 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Car No.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page New Rental Wizard - Control CarNo - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1928650609 - Control 837247550 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>From Date</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page New Rental Wizard - Control FromDate - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1928650609 - Control 3446937148 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Registration No.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page New Rental Wizard - Control RegistrationNo - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1928650609 - Control 4137594593 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>To Date</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page New Rental Wizard - Control ToDate - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1928650609 - Control 2020766951 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Step 3: Select Car Insurance Type</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page New Rental Wizard - Control InsuranceGroup - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1928650609 - Control 2495768110 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Car Insurance</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page New Rental Wizard - Control CarInsurance - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1928650609 - Control 860383075 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Car insurance types</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page New Rental Wizard - Control CarInsuranceTypes - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1928650609 - Control 3849608216 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Step 4: Summary &amp; Create</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page New Rental Wizard - Control FinishGroup - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1928650609 - Control 2964040059 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Car Insurance Cost(€)</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page New Rental Wizard - Control CarInsuranceCost - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1928650609 - Control 4149789104 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Selected Car</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page New Rental Wizard - Control ChosenCar - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1928650609 - Control 477398138 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Car Insurance</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page New Rental Wizard - Control ChosenCarInsurance - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1928650609 - Control 4206177320 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Registration No.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page New Rental Wizard - Control ChosenRegistrationNo - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1928650609 - Control 2443417848 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Renter No.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page New Rental Wizard - Control ChosenRenterMo - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1928650609 - Control 2486847715 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Renter Name</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page New Rental Wizard - Control ChosenRenterName - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1928650609 - Control 4144964944 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Rental Day(s) Cost(€)</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page New Rental Wizard - Control RentalDaysCost - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1928650609 - Control 3694632347 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Total Cost(€)</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page New Rental Wizard - Control TotalCost - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1928650609 - Action 2438272767 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Back</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page New Rental Wizard - Action ActionBack - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1928650609 - Action 3259912055 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Finish</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page New Rental Wizard - Action ActionFinish - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1928650609 - Action 914282563 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Next</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page New Rental Wizard - Action ActionNext - Property Caption</note>
         </trans-unit>
         <trans-unit id="Page 3939478382 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Rent Setup</source>

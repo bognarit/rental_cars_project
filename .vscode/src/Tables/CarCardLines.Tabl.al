@@ -2,6 +2,7 @@ table 50105 "Car Card Lines"
 {
     DataClassification = CustomerContent;
     Caption = 'Car Lines';
+    LookupPageId = "Car Card Lines";
 
     fields
     {
