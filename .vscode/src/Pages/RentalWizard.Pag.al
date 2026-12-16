@@ -131,8 +131,10 @@ page 50123 "New Rental Wizard"
                         Caption = 'From Date';
 
                         trigger OnValidate()
+                        var
+                            RentalWizardMgt: Codeunit "Rental Wizard Management";
                         begin
-                            ChooseFromDateAndToDate();
+                            RentalWizardMgt.ChooseFromDateAndToDate(RenterNo, CarNo, RegistrationNo, FromDate, ToDate, RegNoEditable);
                         end;
                     }
                     field(ToDate; ToDate)
@@ -141,8 +143,10 @@ page 50123 "New Rental Wizard"
                         Caption = 'To Date';
 
                         trigger OnValidate()
+                        var
+                            RentalWizardMgt: Codeunit "Rental Wizard Management";
                         begin
-                            ChooseFromDateAndToDate();
+                            RentalWizardMgt.ChooseFromDateAndToDate(RenterNo, CarNo, RegistrationNo, FromDate, ToDate, RegNoEditable);
                         end;
                     }
                 }
@@ -240,6 +244,13 @@ page 50123 "New Rental Wizard"
 
                 trigger OnAction()
                 begin
+                    if Step = 4 then begin
+                        RentalDays := 0;
+                        RentalDaysCost := 0;
+                        CarInsuranceCost := 0;
+                        TotalCost := 0;
+                    end;
+
                     NextStep(true);
                 end;
             }
@@ -252,8 +263,11 @@ page 50123 "New Rental Wizard"
                 InFooterBar = true;
 
                 trigger OnAction()
+                var
+                    RentalWizardMgt: Codeunit "Rental Wizard Management";
                 begin
-                    ValidateStepAndCalculate();
+                    RentalWizardMgt.ValidateStepAndCalculate(Step, DispatcherNo, RenterNo, CarNo, RegistrationNo, FromDate, ToDate, CarInsurance,
+                                                             CarInsuranceTypes, CarInsuranceCost, RentalDays, RentalDaysCost, TotalCost);
                     NextStep(false);
                 end;
             }
@@ -266,8 +280,11 @@ page 50123 "New Rental Wizard"
                 InFooterBar = true;
 
                 trigger OnAction()
+                var
+                    RentalWizardMgt: Codeunit "Rental Wizard Management";
                 begin
-                    CreateRentalCard();
+                    RentalWizardMgt.CreateRentalCard(DispatcherNo, RenterNo, CarNo, FromDate, ToDate, RegistrationNo, CarInsurance, CarInsuranceTypes,
+                                                    CarInsuranceCost, RentalDaysCost, TotalCost);
                     CurrPage.Close();
                 end;
             }
@@ -309,111 +326,6 @@ page 50123 "New Rental Wizard"
            MediaResourcesStandard.Get(MediaRepositoryStandard."Media Resources Ref")
         then
             TopBannerVisible := MediaResourcesStandard."Media Reference".HasValue();
-    end;
-
-    local procedure ChooseFromDateAndToDate()
-    var
-        Rental: Record Rental;
-        Renter: Record Renter;
-    begin
-        if CarNo = '' then
-            Error('Please choose a Car No. first!');
-
-        if FromDate = 0D then
-            FromDate := ToDate;
-        if ToDate = 0D then
-            ToDate := FromDate;
-
-        if Today < FromDate then begin
-            RegNoEditable := false;
-            Clear(RegistrationNo);
-        end else begin
-            RegNoEditable := true
-        end;
-
-        Rental.SetRange("Renter No.", RenterNo);
-        Rental.SetFilter("From Date", '<=%1', ToDate);
-        Rental.SetFilter("To Date", '>=%1', FromDate);
-        Rental.SetFilter("Rental Status", '<>%1', Rental."Rental Status"::Returned);
-
-        if Rental.FindFirst() then begin
-            if (Rental."Renter Type" = Rental."Renter Type"::Company) then begin
-                if Rental.Count() >= 6 then
-                    Error('Company renter %1 already has 6 active rentals during the selected period. A maximum of 6 vehicles can be rented at the same time.', Rental."Renter Name");
-            end else if (Rental."Renter Type" = Rental."Renter Type"::Private) then begin
-                if Rental.Count() >= 1 then
-                    Error('Private renter %1 already has an active rental during the selected period.', Rental."Renter Name");
-            end;
-        end;
-    end;
-
-    local procedure ValidateStepAndCalculate()
-    begin
-        if Step = 1 then
-            if (DispatcherNo = '') or (RenterNo = '') then
-                Error('Please fill ''Dispatcher No.'' and ''Renter No.'' fields!');
-
-        if Step = 2 then begin
-            if (CarNo = '') or (FromDate = 0D) or (ToDate = 0D) then
-                Error('Please fill ''Car No.'', ''From Date'' and ''To Date'' fields!');
-
-            if (RegistrationNo = '') and (FromDate = Today) then
-                Error('Please fill ''Registration No.'' field!');
-
-            if (FromDate <> 0D) and (ToDate <> 0D) then begin
-                if FromDate > ToDate then
-                    Error('The From Date %1 cannot be after the To Date %2.', FromDate, ToDate);
-
-                if (FromDate < Today) then
-                    Error('You cannot choose an earlier date. Please choose another date!');
-            end;
-        end;
-
-        if Step = 3 then begin
-            if (CarInsurance = true) and (CarInsuranceTypes = CarInsuranceTypes::" ") then
-                Error('Please fill ''Car Insurance Type'' field!');
-
-            RentalDays := (ToDate + 1) - FromDate;
-            case RentalDays of
-                1:
-                    RentalDaysCost := 70;
-                2 .. 7:
-                    RentalDaysCost := 60 * RentalDays;
-                8 .. 30:
-                    RentalDaysCost := 50 * RentalDays;
-                else
-                    RentalDaysCost := 40 * RentalDays;
-            end;
-
-            case CarInsuranceTypes of
-                CarInsuranceTypes::" ":
-                    CarInsuranceCost := 0;
-                CarInsuranceTypes::TwentyFivePercent:
-                    CarInsuranceCost := 25;
-                CarInsuranceTypes::FiftyPercent:
-                    CarInsuranceCost := 50;
-                CarInsuranceTypes::HundredPercent:
-                    CarInsuranceCost := 100;
-            end;
-
-            TotalCost := RentalDaysCost + CarInsuranceCost;
-        end;
-    end;
-
-    local procedure CreateRentalCard()
-    var
-        Rental: Record Rental;
-    begin
-        Rental.Init();
-        Rental.Insert(true);
-        Rental.Validate("Dispatcher No.", DispatcherNo);
-        Rental.Validate("Renter No.", RenterNo);
-        Rental.Validate("Car No.", CarNo);
-        Rental.Validate("Registration No.", RegistrationNo);
-        Rental.Validate("From Date", FromDate);
-        Rental.Validate("To Date", ToDate);
-        Rental.Modify(true);
-        Page.Run(Page::"Rental Card", Rental);
     end;
 
     var
