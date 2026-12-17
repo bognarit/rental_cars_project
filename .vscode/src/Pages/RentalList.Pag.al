@@ -96,6 +96,24 @@ page 50102 "Rental List"
         }
     }
 
+    actions
+    {
+        area(Processing)
+        {
+            action(NewRentalWizard)
+            {
+                Caption = 'New Rental Wizard';
+                ApplicationArea = All;
+                Promoted = true;
+                PromotedCategory = Process;
+                PromotedIsBig = true;
+                PromotedOnly = true;
+                Image = "Invoicing-MDL-New";
+                RunObject = page "New Rental Wizard";
+            }
+        }
+    }
+
     trigger OnAfterGetRecord()
     begin
         if Rec."Rental Status" = Rec."Rental Status"::Released then

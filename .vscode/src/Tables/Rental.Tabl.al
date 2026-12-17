@@ -439,7 +439,7 @@ table 50102 "Rental"
     end;
 
     var
-        Text001Err: Label 'Please choose a Renter, a Car No. und a Registration No. first!';
+        Text001Err: Label 'Please choose a ''Renter'', a ''Car No.'' und a ''Registration No.'' first!';
         Text002Err: Label 'The ending mileage cannot be negative.';
         Text003Err: Label 'The ending mileage must be greater than the starting mileage.';
         Text004Err: Label 'The car currently is being serviced.';

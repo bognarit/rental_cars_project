@@ -509,7 +509,7 @@
           <note from="Xliff Generator" annotates="general" priority="3">Table Rental - Property Caption</note>
         </trans-unit>
         <trans-unit id="Table 2513429772 - NamedType 2316870939" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Please choose a Renter, a Car No. und a Registration No. first!</source>
+          <source>Please choose a 'Renter', a 'Car No.' und a 'Registration No.' first!</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Table Rental - NamedType Text001Err</note>
         </trans-unit>
@@ -1118,6 +1118,51 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Rental Notification Mgt. - NamedType Text001</note>
         </trans-unit>
+        <trans-unit id="Codeunit 2516410036 - NamedType 2316870939" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Please choose a 'Car No.' first!</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Rental Wizard Management - NamedType Text001Err</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2516410036 - NamedType 1858590414" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Please fill 'Dispatcher No.' and 'Renter No.' fields!</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Rental Wizard Management - NamedType Text002Err</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2516410036 - NamedType 672156893" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Please fill 'Car No.', 'From Date' and 'To Date' fields!</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Rental Wizard Management - NamedType Text003Err</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2516410036 - NamedType 956639880" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Please fill 'Registration No.' field!</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Rental Wizard Management - NamedType Text004Err</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2516410036 - NamedType 2643262487" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The From Date %1 cannot be after the To Date %2.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Rental Wizard Management - NamedType Text005Err</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2516410036 - NamedType 1422248010" size-unit="char" translate="yes" xml:space="preserve">
+          <source>You cannot choose an earlier date. Please choose another date!</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Rental Wizard Management - NamedType Text006Err</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2516410036 - NamedType 998548441" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Company renter %1 already has 6 active rentals during the selected period. A maximum of 6 vehicles can be rented at the same time.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Rental Wizard Management - NamedType Text007Err</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2516410036 - NamedType 2364520756" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Private renter %1 already has an active rental during the selected period.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Rental Wizard Management - NamedType Text008Err</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2516410036 - NamedType 1504301347" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Please fill 'Car Insurance Type' field!</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Rental Wizard Management - NamedType Text009Err</note>
+        </trans-unit>
         <trans-unit id="Codeunit 739704395 - NamedType 3114637384" size-unit="char" translate="yes" xml:space="preserve">
           <source>The Service has been closed.</source>
           <note from="Developer" annotates="general" priority="2"></note>
@@ -1458,10 +1503,10 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page New Rental Wizard - Property Caption</note>
         </trans-unit>
-        <trans-unit id="Page 1928650609 - Control 1121962313 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source></source>
+        <trans-unit id="Page 1928650609 - NamedType 2316870939" size-unit="char" translate="yes" xml:space="preserve">
+          <source>There are no available vehicles for the selected car model.</source>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page New Rental Wizard - Control StandardBanner - Property Caption</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page New Rental Wizard - NamedType Text001Err</note>
         </trans-unit>
         <trans-unit id="Page 1928650609 - Control 3227424855 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Step 1: Select Dispatcher and Renter</source>
@@ -1742,6 +1787,11 @@
           <source>General</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page Rental List - Control General - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 340846110 - Action 814280001 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>New Rental Wizard</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Rental List - Action NewRentalWizard - Property Caption</note>
         </trans-unit>
         <trans-unit id="Page 2718008658 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Renter</source>

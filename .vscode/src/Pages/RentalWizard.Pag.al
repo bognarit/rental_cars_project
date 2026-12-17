@@ -11,9 +11,9 @@ page 50123 "New Rental Wizard"
         {
             group(StandardBanner)
             {
-                Caption = '';
                 Editable = false;
                 Visible = TopBannerVisible;
+
                 field(MediaResourcesStd; MediaResourcesStandard."Media Reference")
                 {
                     ApplicationArea = All;
@@ -25,14 +25,17 @@ page 50123 "New Rental Wizard"
             group(Step1)
             {
                 Visible = Step = 1;
+
                 group(WelcomeGroup)
                 {
                     Caption = 'Step 1: Select Dispatcher and Renter';
+
                     field(DispatcherNo; DispatcherNo)
                     {
                         ApplicationArea = All;
                         Caption = 'Dispatcher No.';
                         TableRelation = Employee."No." where("Rent Role" = const(Dispatcher));
+
                         trigger OnValidate()
                         var
                             Employee: Record Employee;
@@ -54,6 +57,7 @@ page 50123 "New Rental Wizard"
                         ApplicationArea = All;
                         Caption = 'Renter No.';
                         TableRelation = Renter."Renter No.";
+
                         trigger OnValidate()
                         var
                             Renter: Record Renter;
@@ -76,9 +80,11 @@ page 50123 "New Rental Wizard"
             group(Step2)
             {
                 Visible = Step = 2;
+
                 group(DatesGroup)
                 {
                     Caption = 'Step 2: Rental Car and Period';
+
                     field(CarNo; CarNo)
                     {
                         ApplicationArea = All;
@@ -94,7 +100,6 @@ page 50123 "New Rental Wizard"
                     {
                         ApplicationArea = All;
                         Caption = 'Registration No.';
-
                         Editable = RegNoEditable;
 
                         trigger OnLookup(var Text: Text): Boolean
@@ -105,7 +110,7 @@ page 50123 "New Rental Wizard"
                             CarCardLines.SetRange("Car Status", "Car Status"::Available);
 
                             if CarCardLines.IsEmpty() then
-                                Error('There are no available vehicles for the selected car model.');
+                                Error(Text001Err);
 
                             if Page.RunModal(Page::"Car Card Lines Lookup", CarCardLines) = Action::LookupOK then begin
                                 Text := CarCardLines."Registration No.";
@@ -155,9 +160,11 @@ page 50123 "New Rental Wizard"
             group(Step3)
             {
                 Visible = Step = 3;
+
                 group(InsuranceGroup)
                 {
                     Caption = 'Step 3: Select Car Insurance Type';
+
                     field(CarInsurance; CarInsurance)
                     {
                         ApplicationArea = All;
@@ -174,9 +181,11 @@ page 50123 "New Rental Wizard"
             group(Step4)
             {
                 Visible = Step = 4;
+
                 group(FinishGroup)
                 {
                     Caption = 'Step 4: Summary & Create';
+
                     field(ChosenRenterMo; RenterNo)
                     {
                         ApplicationArea = All;
@@ -351,4 +360,5 @@ page 50123 "New Rental Wizard"
         CarInsuranceCost: Decimal;
         RentalDaysCost: Decimal;
         TotalCost: Decimal;
+        Text001Err: Label 'There are no available vehicles for the selected car model.';
 }

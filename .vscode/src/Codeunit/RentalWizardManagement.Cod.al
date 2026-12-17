@@ -1,12 +1,10 @@
 codeunit 50108 "Rental Wizard Management"
 {
-    procedure ChooseFromDateAndToDate(RenterNo: Code[20]; CarNo: Code[20]; var RegistrationNo: Text[50]; var FromDate: Date; var ToDate: Date; var RegNoEditable: Boolean)
-    var
-        Rental: Record Rental;
-        Renter: Record Renter;
+    procedure ChooseFromDateAndToDate(RenterNo: Code[20]; CarNo: Code[20]; var RegistrationNo: Text[50]; var FromDate: Date; var ToDate: Date;
+                                      var RegNoEditable: Boolean)
     begin
         if CarNo = '' then
-            Error('Please choose a Car No. first!');
+            Error(Text001Err);
 
         if FromDate = 0D then
             FromDate := ToDate;
@@ -19,50 +17,53 @@ codeunit 50108 "Rental Wizard Management"
         end else begin
             RegNoEditable := true
         end;
-
-        Rental.SetRange("Renter No.", RenterNo);
-        Rental.SetFilter("From Date", '<=%1', ToDate);
-        Rental.SetFilter("To Date", '>=%1', FromDate);
-        Rental.SetFilter("Rental Status", '<>%1', Rental."Rental Status"::Returned);
-
-        if Rental.FindFirst() then begin
-            if (Rental."Renter Type" = Rental."Renter Type"::Company) then begin
-                if Rental.Count() >= 6 then
-                    Error('Company renter %1 already has 6 active rentals during the selected period. A maximum of 6 vehicles can be rented at the same time.', Rental."Renter Name");
-            end else if (Rental."Renter Type" = Rental."Renter Type"::Private) then begin
-                if Rental.Count() >= 1 then
-                    Error('Private renter %1 already has an active rental during the selected period.', Rental."Renter Name");
-            end;
-        end;
     end;
 
     procedure ValidateStepAndCalculate(Step: Integer; DispatcherNo: Code[20]; RenterNo: Code[20]; CarNo: Code[20]; RegistrationNo: Text[50];
                                        FromDate: Date; ToDate: Date; CarInsurance: Boolean; CarInsuranceTypes: Enum "Car Insurance Types";
                                        var CarInsuranceCost: Decimal; var RentalDays: Integer; var RentalDaysCost: Decimal; var TotalCost: Decimal)
+    var
+        Rental: Record Rental;
+        Renter: Record Renter;
     begin
         if Step = 1 then
             if (DispatcherNo = '') or (RenterNo = '') then
-                Error('Please fill ''Dispatcher No.'' and ''Renter No.'' fields!');
+                Error(Text002Err);
 
         if Step = 2 then begin
             if (CarNo = '') or (FromDate = 0D) or (ToDate = 0D) then
-                Error('Please fill ''Car No.'', ''From Date'' and ''To Date'' fields!');
+                Error(Text003Err);
 
             if (RegistrationNo = '') and (FromDate = Today) then
-                Error('Please fill ''Registration No.'' field!');
+                Error(Text004Err);
 
             if (FromDate <> 0D) and (ToDate <> 0D) then begin
                 if FromDate > ToDate then
-                    Error('The From Date %1 cannot be after the To Date %2.', FromDate, ToDate);
+                    Error(Text005Err, FromDate, ToDate);
 
                 if (FromDate < Today) then
-                    Error('You cannot choose an earlier date. Please choose another date!');
+                    Error(Text006Err);
+            end;
+
+            Rental.SetRange("Renter No.", RenterNo);
+            Rental.SetFilter("From Date", '<=%1', ToDate);
+            Rental.SetFilter("To Date", '>=%1', FromDate);
+            Rental.SetFilter("Rental Status", '<>%1', Rental."Rental Status"::Returned);
+
+            if Rental.FindFirst() then begin
+                if (Rental."Renter Type" = Rental."Renter Type"::Company) then begin
+                    if Rental.Count() >= 6 then
+                        Error(Text007Err, Rental."Renter Name");
+                end else if (Rental."Renter Type" = Rental."Renter Type"::Private) then begin
+                    if Rental.Count() >= 1 then
+                        Error(Text008Err, Rental."Renter Name");
+                end;
             end;
         end;
 
         if Step = 3 then begin
             if (CarInsurance = true) and (CarInsuranceTypes = CarInsuranceTypes::" ") then
-                Error('Please fill ''Car Insurance Type'' field!');
+                Error(Text009Err);
 
             RentalDays := (ToDate + 1) - FromDate;
             case RentalDays of
@@ -142,4 +143,15 @@ codeunit 50108 "Rental Wizard Management"
 
         Page.Run(Page::"Rental Card", Rental);
     end;
+
+    var
+        Text001Err: Label 'Please choose a ''Car No.'' first!';
+        Text002Err: Label 'Please fill ''Dispatcher No.'' and ''Renter No.'' fields!';
+        Text003Err: Label 'Please fill ''Car No.'', ''From Date'' and ''To Date'' fields!';
+        Text004Err: Label 'Please fill ''Registration No.'' field!';
+        Text005Err: Label 'The From Date %1 cannot be after the To Date %2.';
+        Text006Err: Label 'You cannot choose an earlier date. Please choose another date!';
+        Text007Err: Label 'Company renter %1 already has 6 active rentals during the selected period. A maximum of 6 vehicles can be rented at the same time.';
+        Text008Err: Label 'Private renter %1 already has an active rental during the selected period.';
+        Text009Err: Label 'Please fill ''Car Insurance Type'' field!';
 }
