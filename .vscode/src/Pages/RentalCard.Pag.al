@@ -476,12 +476,15 @@ page 50103 "Rental Card"
 
                 trigger OnAction()
                 var
+                    EmailMgt: Codeunit "Email Management";
                     RentalMgt: Codeunit "Rental Management";
                     ServiceMgt: Codeunit "Service Management";
                 begin
                     ServiceMgt.SendTheCarToTheService(Rec);
                     RentalMgt.UpdateCarStatus(Rec);
                     Rec.Modify(true);
+
+                    EmailMgt.SendServiceEmail(Rec);
                     CurrPage.Update(false);
                 end;
             }

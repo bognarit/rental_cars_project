@@ -35,6 +35,10 @@ page 50107 "Rent Setup"
                     ApplicationArea = All;
                     Importance = Promoted;
                 }
+                field("Service Email"; Rec."Service Email")
+                {
+                    ApplicationArea = All;
+                }
             }
         }
     }

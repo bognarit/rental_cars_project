@@ -31,6 +31,11 @@ table 50104 "Rent Setup"
             Caption = 'Service Data No. Series';
             TableRelation = "No. Series";
         }
+        field(6; "Service Email"; Text[100])
+        {
+            Caption = 'Service Email';
+            ExtendedDatatype = EMail;
+        }
     }
 
     keys

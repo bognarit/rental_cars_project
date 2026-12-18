@@ -503,6 +503,11 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Table Rent Setup - Field Service Data No. Series - Property Caption</note>
         </trans-unit>
+        <trans-unit id="Table 3939478382 - Field 3310639043 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Service Email</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Rent Setup - Field Service Email - Property Caption</note>
+        </trans-unit>
         <trans-unit id="Table 2513429772 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Rental</source>
           <note from="Developer" annotates="general" priority="2"></note>
@@ -1072,6 +1077,16 @@
           <source>Unit Price</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Table Service Card Lines - Field Unit Price - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3167070505 - NamedType 4008849492" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Hello Service Team,&lt;br&gt;&lt;br&gt;A vehicle has been sent to service with the following details:&lt;br&gt;&lt;br&gt;- Car No.: %1&lt;br&gt;- Registration No.: %2&lt;br&gt;- Current Mileage: %3 km&lt;br&gt;- Service Date: %4&lt;br&gt;&lt;br&gt;Please confirm receipt and share the expected completion date.&lt;br&gt;&lt;br&gt;Best regards,&lt;br&gt;Fleet Management</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Email Management - NamedType BodyTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3167070505 - NamedType 2679221408" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Service Request – Vehicle %1 (%2)</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Email Management - NamedType SubjectTxt</note>
         </trans-unit>
         <trans-unit id="Codeunit 1666565541 - NamedType 3114637384" size-unit="char" translate="yes" xml:space="preserve">
           <source>Are you sure to close the %1 rental?</source>
