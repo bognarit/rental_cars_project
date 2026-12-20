@@ -112,8 +112,10 @@ page 50115 "Service Card"
                 trigger OnAction()
                 var
                     ServiceMgt: Codeunit "Service Management";
+                    EmailMgt: Codeunit "Email Management";
                 begin
                     ServiceMgt.ProcessServiceClosure(Rec);
+                    EmailMgt.SendServiceInvoiceEmail(Rec);
 
                     IsLinesEditable := false;
                     CurrPage.Update(false);
@@ -133,8 +135,11 @@ page 50115 "Service Card"
                 trigger OnAction()
                 var
                     ServiceControlMgt: Codeunit "Service Control Management";
+                    EmailMgt: Codeunit "Email Management";
                 begin
                     ServiceControlMgt.CompleteService(Rec);
+                    EmailMgt.SendServiceInvoiceEmail(Rec);
+
                     IsLinesEditable := false;
                     CurrPage.Update(false);
                 end;

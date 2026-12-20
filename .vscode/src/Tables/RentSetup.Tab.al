@@ -36,6 +36,11 @@ table 50104 "Rent Setup"
             Caption = 'Service Email';
             ExtendedDatatype = EMail;
         }
+        field(7; "Company Email"; Text[100])
+        {
+            Caption = 'Company Email';
+            ExtendedDatatype = EMail;
+        }
     }
 
     keys

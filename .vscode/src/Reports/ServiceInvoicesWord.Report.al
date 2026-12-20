@@ -7,64 +7,68 @@ report 50103 "Service Invoices - Word"
 
     dataset
     {
-        dataitem(ServiceDataLines; "Service Card Lines")
+        dataitem(Service; Service)
         {
             column(ServiceNo; "Service No.")
             {
             }
-            column(LineNo; "Line No.")
+            column(CarNo; "Car No.")
             {
             }
-            column(Type; Type)
+            column(RegistrationNo; "Registration No.")
             {
             }
-            column(CarPart; "Car Part")
+            column(FromDate; "From Date")
             {
             }
-            column(Manufacturer; Manufacturer)
-            {
-            }
-            column(OrderNec; "Order Necessary")
-            {
-            }
-            column(OrdeDate; "Order Date")
-            {
-            }
-            column(DeliveryDate; "Delivery Date")
-            {
-            }
-            column(Cost; Cost)
-            {
-            }
-            column(FromDate; FromDate)
-            {
-            }
-            column(ToDate; ToDate)
-            {
-            }
-            column(Quantity; Quantity)
-            {
-            }
-            column(UnitPrice; "Unit Price")
+            column(ToDate; "To Date")
             {
             }
             column(TotalCost; TotalCost)
             {
             }
+            dataitem(ServiceDataLines; "Service Card Lines")
+            {
+                DataItemLink = "Service No." = field("Service No.");
 
+                column(LineNo; "Line No.")
+                {
+                }
+                column(Type; Type)
+                {
+                }
+                column(CarPart; "Car Part")
+                {
+                }
+                column(Manufacturer; Manufacturer)
+                {
+                }
+                column(OrderNec; "Order Necessary")
+                {
+                }
+                column(OrderDate; "Order Date")
+                {
+                }
+                column(DeliveryDate; "Delivery Date")
+                {
+                }
+                column(Quantity; Quantity)
+                {
+                }
+                column(UnitPrice; "Unit Price")
+                {
+                }
+                column(Cost; Cost)
+                {
+                }
+            }
             trigger OnAfterGetRecord()
             var
                 ServiceCardLines: Record "Service Card Lines";
-                ServiceList: Record "Service";
             begin
                 ServiceCardLines.SetRange("Service No.", "Service No.");
                 ServiceCardLines.Calcsums(Cost);
                 TotalCost := ServiceCardLines.Cost;
-
-                ServiceList.SetRange("Service No.", "Service No.");
-                ServiceList.FindFirst();
-                FromDate := ServiceList."From Date";
-                ToDate := ServiceList."To Date";
             end;
         }
     }
@@ -82,6 +86,4 @@ report 50103 "Service Invoices - Word"
 
     var
         TotalCost: Decimal;
-        FromDate: Date;
-        ToDate: Date;
 }

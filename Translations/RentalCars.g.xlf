@@ -488,6 +488,11 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Table Rent Setup - Field Car List No. Series - Property Caption</note>
         </trans-unit>
+        <trans-unit id="Table 3939478382 - Field 3568693957 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Company Email</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Rent Setup - Field Company Email - Property Caption</note>
+        </trans-unit>
         <trans-unit id="Table 3939478382 - Field 295196514 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Rental List No. Series</source>
           <note from="Developer" annotates="general" priority="2"></note>
@@ -1078,15 +1083,25 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Table Service Card Lines - Field Unit Price - Property Caption</note>
         </trans-unit>
-        <trans-unit id="Codeunit 3167070505 - NamedType 4008849492" size-unit="char" translate="yes" xml:space="preserve">
+        <trans-unit id="Codeunit 3167070505 - NamedType 3539605515" size-unit="char" translate="yes" xml:space="preserve">
           <source>Hello Service Team,&lt;br&gt;&lt;br&gt;A vehicle has been sent to service with the following details:&lt;br&gt;&lt;br&gt;- Car No.: %1&lt;br&gt;- Registration No.: %2&lt;br&gt;- Current Mileage: %3 km&lt;br&gt;- Service Date: %4&lt;br&gt;&lt;br&gt;Please confirm receipt and share the expected completion date.&lt;br&gt;&lt;br&gt;Best regards,&lt;br&gt;Fleet Management</source>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Email Management - NamedType BodyTxt</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Email Management - NamedType Body001Txt</note>
         </trans-unit>
-        <trans-unit id="Codeunit 3167070505 - NamedType 2679221408" size-unit="char" translate="yes" xml:space="preserve">
+        <trans-unit id="Codeunit 3167070505 - NamedType 466103182" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Hello Fleet Team,&lt;br&gt;&lt;br&gt;The service for the following vehicle has been completed:&lt;br&gt;&lt;br&gt;- Service No.: %1&lt;br&gt;- Car No.: %2&lt;br&gt;- Registration No.: %3&lt;br&gt;&lt;br&gt;Please find the detailed service report attached as a PDF.&lt;br&gt;&lt;br&gt;Best regards,&lt;br&gt;Service / Workshop</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Email Management - NamedType Body002Txt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3167070505 - NamedType 993788055" size-unit="char" translate="yes" xml:space="preserve">
           <source>Service Request – Vehicle %1 (%2)</source>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Email Management - NamedType SubjectTxt</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Email Management - NamedType Subject001Txt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3167070505 - NamedType 2183877978" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Service Completed – %1 (%2 / %3)</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Email Management - NamedType Subject002Txt</note>
         </trans-unit>
         <trans-unit id="Codeunit 1666565541 - NamedType 3114637384" size-unit="char" translate="yes" xml:space="preserve">
           <source>Are you sure to close the %1 rental?</source>
