@@ -110,6 +110,16 @@ table 50106 "Service"
             Caption = 'Responsible Employee Name';
             Editable = false;
         }
+        field(70; "Service Reason"; Enum "Service Reason")
+        {
+            Caption = 'Service Reason';
+            Editable = false;
+        }
+        field(75; "Mileage"; Integer)
+        {
+            Caption = 'Mileage';
+            Editable = false;
+        }
     }
     keys
     {

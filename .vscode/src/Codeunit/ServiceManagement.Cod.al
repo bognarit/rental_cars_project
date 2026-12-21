@@ -136,6 +136,8 @@ codeunit 50103 "Service Management"
             ServiceList."Car Brand" := Rental."Car Brand";
             ServiceList."Car Model" := Rental."Car Model";
             ServiceList."Registration No." := Rental."Registration No.";
+            ServiceList."Service Reason" := ServiceList."Service Reason"::"Repair / Damage";
+            ServiceList.Mileage := Rental."Ending Mileage";
             ServiceList."From Date" := Rental."Service From Date";
             ServiceList.Status := ServiceList.Status::Service;
             ServiceList.Details := Rental."New Damage Details";

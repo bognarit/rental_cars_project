@@ -1119,6 +1119,12 @@
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Table Service - Field From Date - Property Caption</note>
         </trans-unit>
+        <trans-unit id="Table 2187938695 - Field 736648186 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Mileage</source>
+          <target>Kilometerstand</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Service - Field Mileage - Property Caption</note>
+        </trans-unit>
         <trans-unit id="Table 2187938695 - Field 3430636682 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Registration No.</source>
           <target>Kennzeichen</target>
@@ -1154,6 +1160,12 @@
           <target>Servicenr.</target>
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Table Service - Field Service No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2187938695 - Field 3611308955 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Service Reason</source>
+          <target>Servicegrund</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Service - Field Service Reason - Property Caption</note>
         </trans-unit>
         <trans-unit id="Table 2187938695 - Field 513339096 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Status</source>
@@ -1300,8 +1312,9 @@
           <note from="Xliff Generator" annotates="general" priority="3">Table Service Card Lines - Field Unit Price - Property Caption</note>
         </trans-unit>
         <trans-unit id="Codeunit 3167070505 - NamedType 3539605515" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Hello Service Team,&lt;br&gt;&lt;br&gt;A vehicle has been sent to service with the following details:&lt;br&gt;&lt;br&gt;- Car No.: %1&lt;br&gt;- Registration No.: %2&lt;br&gt;- Current Mileage: %3 km&lt;br&gt;- Service Date: %4&lt;br&gt;&lt;br&gt;Please confirm receipt and share the expected completion date.&lt;br&gt;&lt;br&gt;Best regards,&lt;br&gt;Fleet Management</source>
-          <target>Hallo Service-Team,&lt;br&gt;&lt;br&gt;ein Fahrzeug wurde mit folgenden Daten in den Service geschickt:&lt;br&gt;&lt;br&gt;- Fahrzeugnr.: %1&lt;br&gt;- Kennzeichen: %2&lt;br&gt;- Aktueller Kilometerstand: %3 km&lt;br&gt;- Servicedatum: %4&lt;br&gt;&lt;br&gt;Bitte bestätigen Sie den Eingang und teilen Sie uns den voraussichtlichen Fertigstellungstermin mit.&lt;br&gt;&lt;br&gt;Mit freundlichen Grüßen&lt;br&gt;Fuhrparkmanagement</target>
+          <source>Hello Service Team,&lt;br&gt;&lt;br&gt;A vehicle has been sent to service with the following details:&lt;br&gt;&lt;br&gt;- Car No.: %1&lt;br&gt;- Registration No.: %2&lt;br&gt;- Current Mileage: %3 km&lt;br&gt;- Service Date: %4&lt;br&gt;&lt;br&gt;Please find the service order attached as a PDF. Please confirm receipt and share the expected completion date.&lt;br&gt;&lt;br&gt;Best regards,&lt;br&gt;Fleet Management</source>
+          <target>Hallo Service-Team,&lt;br&gt;&lt;br&gt;ein Fahrzeug wurde mit folgenden Daten in den Service geschickt:&lt;br&gt;&lt;br&gt;- Fahrzeugnr.: %1&lt;br&gt;- Kennzeichen: %2&lt;br&gt;- Aktueller Kilometerstand: %3 km&lt;br&gt;- Servicedatum: %4&lt;br&gt;&lt;br&gt;Den Serviceauftrag finden Sie im Anhang als PDF. Bitte bestätigen Sie den Eingang und teilen Sie uns den voraussichtlichen Fertigstellungstermin mit.&lt;br&gt;&lt;br&gt;Mit freundlichen Grüßen&lt;br&gt;Fuhrparkmanagement</target>
+          <note from="XLIFF Sync" annotates="general" priority="1">Source text has changed. Please review the translation.</note>
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Email Management - NamedType Body001Txt</note>
         </trans-unit>
@@ -2392,16 +2405,28 @@
           <note from="Xliff Generator" annotates="general" priority="3">Page Service Date Selector - Property Caption</note>
         </trans-unit>
         <trans-unit id="Page 2636517112 - NamedType 2316870939" size-unit="char" translate="yes" xml:space="preserve">
-          <source>You cannot choose an earlier date. Please choose another date!</source>
-          <target>Sie können ein früheres Datum nicht wählen. Bitte wählen Sie ein anderes Datum!</target>
+          <source>Please fill the 'Service Reason' field!</source>
+          <target>Bitte wählen Sie einen Servicegrund aus!</target>
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Page Service Date Selector - NamedType Text001Err</note>
         </trans-unit>
         <trans-unit id="Page 2636517112 - NamedType 1858590414" size-unit="char" translate="yes" xml:space="preserve">
+          <source>You cannot choose an earlier date. Please choose another date!</source>
+          <target>Sie können ein früheres Datum nicht wählen. Bitte wählen Sie ein anderes Datum!</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Service Date Selector - NamedType Text002Err</note>
+        </trans-unit>
+        <trans-unit id="Page 2636517112 - NamedType 672156893" size-unit="char" translate="yes" xml:space="preserve">
           <source>Service operations cannot be scheduled on weekends (%1 is a weekend day). Please select a weekday.</source>
           <target>Servicearbeiten können nicht am Wochenende geplant werden (%1 ist ein Wochenendtag). Bitte wählen Sie einen Arbeitsag.</target>
           <note from="Developer" annotates="general" priority="2"/>
-          <note from="Xliff Generator" annotates="general" priority="3">Page Service Date Selector - NamedType Text002Err</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Service Date Selector - NamedType Text003Err</note>
+        </trans-unit>
+        <trans-unit id="Page 2636517112 - Control 2480832379 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Service Reason</source>
+          <target>Servicegrund</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Service Date Selector - Control ServiceReason - Property Caption</note>
         </trans-unit>
         <trans-unit id="Page 2636517112 - Control 1695033835 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Service Start Date</source>
@@ -2516,6 +2541,24 @@
           <target>Servicerechnungslayout</target>
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Report Service Invoices - Word - ReportLayout ServiceInvoiceLayout - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 4249118596 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Service Order</source>
+          <target>Serviceauftrag</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Service Order - Word - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 4249118596 - ReportLayout 3070244675 - Property 2166945456" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Word Layout of Service Order.</source>
+          <target>Word-Layout des Serviceauftrags.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Service Order - Word - ReportLayout ServiceOrderLayout - Property Summary</note>
+        </trans-unit>
+        <trans-unit id="Report 4249118596 - ReportLayout 3070244675 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>ServiceOrderLayout</source>
+          <target>ServiceauftragLayout</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Service Order - Word - ReportLayout ServiceOrderLayout - Property Caption</note>
         </trans-unit>
         <trans-unit id="PageExtension 735251833 - Control 1397333258 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 866835530">
           <source>Car Rental Information</source>
@@ -2660,6 +2703,30 @@
           <target>Privatperson</target>
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Enum Renter Type - EnumValue Private - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 3611308955 - EnumValue 2441333386 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Inspection</source>
+          <target>Inspektion</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Service Reason - EnumValue Inspection - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 3611308955 - EnumValue 191300787 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Repair / Damage</source>
+          <target>Reparatur / Schaden</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Service Reason - EnumValue Repair / Damage - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 3611308955 - EnumValue 3923692448 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Scheduled Maintenance</source>
+          <target>Planmäßige Wartung</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Service Reason - EnumValue Scheduled Maintenance - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 3611308955 - EnumValue 3019370456 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Tire Change</source>
+          <target>Reifenwechsel</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Service Reason - EnumValue Tire Change - Property Caption</note>
         </trans-unit>
         <trans-unit id="Enum 1418061539 - EnumValue 448741416 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Repaired</source>

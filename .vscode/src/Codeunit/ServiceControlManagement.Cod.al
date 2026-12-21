@@ -7,9 +7,11 @@ codeunit 50107 "Service Control Management"
         RentSetup: Record "Rent Setup";
         NoSeries: Codeunit "No. Series";
         ServiceDateSelector: Page "Service Date Selector";
+        ServiceReason: Enum "Service Reason";
         ServiceStartDate: Date;
     begin
         if ServiceDateSelector.RunModal() in [Action::OK, Action::LookupOK] then begin
+            ServiceReason := ServiceDateSelector.GetServiceReason();
             ServiceStartDate := ServiceDateSelector.GetDatum();
 
             CarCardLines."Car Status" := CarCardLines."Car Status"::Service;
@@ -27,6 +29,7 @@ codeunit 50107 "Service Control Management"
             Service."Car No." := Car."No.";
             Service."Car Brand" := Car.Brand;
             Service."Car Model" := Car.Model;
+            Service."Service Reason" := ServiceReason;
             Service."Registration No." := CarCardLines."Registration No.";
             Service."From Date" := ServiceStartDate;
             Service.Status := Service.Status::Service;

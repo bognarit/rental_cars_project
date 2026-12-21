@@ -59,6 +59,16 @@ page 50115 "Service Card"
                     ApplicationArea = All;
                     Editable = false;
                 }
+                field("Service Reason"; Rec."Service Reason")
+                {
+                    ApplicationArea = All;
+                    Editable = false;
+                }
+                field(Mileage; Rec.Mileage)
+                {
+                    ApplicationArea = All;
+                    Editable = false;
+                }
                 field("From Date"; Rec."From Date")
                 {
                     ApplicationArea = All;
