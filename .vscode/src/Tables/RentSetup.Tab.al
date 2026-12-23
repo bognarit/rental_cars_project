@@ -41,6 +41,21 @@ table 50104 "Rent Setup"
             Caption = 'Company Email';
             ExtendedDatatype = EMail;
         }
+        field(8; "Rental Revenue Account"; Code[20])
+        {
+            Caption = 'Rental Revenue Account';
+            TableRelation = "G/L Account"."No.";
+        }
+        field(9; "Insurance Revenue Account"; Code[20])
+        {
+            Caption = 'Insurance Revenue Account';
+            TableRelation = "G/L Account"."No.";
+        }
+        field(10; "Damage Revenue Account"; Code[20])
+        {
+            Caption = 'Damage Revenue Account';
+            TableRelation = "G/L Account"."No.";
+        }
     }
 
     keys

@@ -591,11 +591,29 @@
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Table Rent Setup - Field Company Email - Property Caption</note>
         </trans-unit>
+        <trans-unit id="Table 3939478382 - Field 3981950716 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Damage Revenue Account</source>
+          <target>Schadenserlöskonto</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Rent Setup - Field Damage Revenue Account - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3939478382 - Field 603129971 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Insurance Revenue Account</source>
+          <targe>Versicherungserlöskonto</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Rent Setup - Field Insurance Revenue Account - Property Caption</note>
+        </trans-unit>
         <trans-unit id="Table 3939478382 - Field 295196514 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Rental List No. Series</source>
           <target>Mietliste Nr.-Serie</target>
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Table Rent Setup - Field Rental List No. Series - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3939478382 - Field 1698159989 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Rental Revenue Account</source>
+          <target>Mieterlöskonto</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Rent Setup - Field Rental Revenue Account - Property Caption</note>
         </trans-unit>
         <trans-unit id="Table 3939478382 - Field 4201864466 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Renter Data No. Series</source>
@@ -776,6 +794,12 @@
           <target>Länder-/Regionscode</target>
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Table Rental - Field Country/Region Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2513429772 - Field 4190130733 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Customer No.</source>
+          <target>Kundennr.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Rental - Field Customer No. - Property Caption</note>
         </trans-unit>
         <trans-unit id="Table 2513429772 - Field 1127944508 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Dispatcher Name</source>
@@ -1314,7 +1338,6 @@
         <trans-unit id="Codeunit 3167070505 - NamedType 3539605515" size-unit="char" translate="yes" xml:space="preserve">
           <source>Hello Service Team,&lt;br&gt;&lt;br&gt;A vehicle has been sent to service with the following details:&lt;br&gt;&lt;br&gt;- Car No.: %1&lt;br&gt;- Registration No.: %2&lt;br&gt;- Current Mileage: %3 km&lt;br&gt;- Service Date: %4&lt;br&gt;&lt;br&gt;Please find the service order attached as a PDF. Please confirm receipt and share the expected completion date.&lt;br&gt;&lt;br&gt;Best regards,&lt;br&gt;Fleet Management</source>
           <target>Hallo Service-Team,&lt;br&gt;&lt;br&gt;ein Fahrzeug wurde mit folgenden Daten in den Service geschickt:&lt;br&gt;&lt;br&gt;- Fahrzeugnr.: %1&lt;br&gt;- Kennzeichen: %2&lt;br&gt;- Aktueller Kilometerstand: %3 km&lt;br&gt;- Servicedatum: %4&lt;br&gt;&lt;br&gt;Den Serviceauftrag finden Sie im Anhang als PDF. Bitte bestätigen Sie den Eingang und teilen Sie uns den voraussichtlichen Fertigstellungstermin mit.&lt;br&gt;&lt;br&gt;Mit freundlichen Grüßen&lt;br&gt;Fuhrparkmanagement</target>
-          <note from="XLIFF Sync" annotates="general" priority="1">Source text has changed. Please review the translation.</note>
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Email Management - NamedType Body001Txt</note>
         </trans-unit>
@@ -2014,11 +2037,23 @@
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Page Rent Setup - Property Caption</note>
         </trans-unit>
-        <trans-unit id="Page 3939478382 - Control 2445482498 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>General</source>
-          <target>Allgemein</target>
+        <trans-unit id="Page 3939478382 - Control 1392835601 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Emails</source>
+          <target>E-Mails</target>
           <note from="Developer" annotates="general" priority="2"/>
-          <note from="Xliff Generator" annotates="general" priority="3">Page Rent Setup - Control General - Property Caption</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Rent Setup - Control Emails - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3939478382 - Control 1450094168 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Invoicing</source>
+          <target>Fakturierung</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Rent Setup - Control Invoicing - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3939478382 - Control 1833901164 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Number Series</source>
+          <target>Nummernserien</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Rent Setup - Control NumberSeries - Property Caption</note>
         </trans-unit>
         <trans-unit id="Page 3975361464 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Rental</source>
@@ -2145,6 +2180,12 @@
           <target>Miete abschließen</target>
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Page Rental Card - Action CloseRental - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3975361464 - Action 3880273359 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Create Sales Invoice</source>
+          <target>Verkaufsrechnung erstellen</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Rental Card - Action CreateSalesInvoice - Property Caption</note>
         </trans-unit>
         <trans-unit id="Page 3975361464 - Action 610841115 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Release Car</source>

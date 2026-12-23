@@ -62,6 +62,11 @@ page 50103 "Rental Card"
                     ApplicationArea = All;
                     Editable = false;
                 }
+                field("Customer No."; Rec."Customer No.")
+                {
+                    ApplicationArea = All;
+                    Editable = (Rec.Availability = Rec.Availability::Available) and (Rec."Rental Status" = Rec."Rental Status"::Open);
+                }
                 group(CompanyDetailsGroup)
                 {
                     ShowCaption = false;
@@ -521,6 +526,23 @@ page 50103 "Rental Card"
                             CurrPage.Update(false);
                         end;
                     end;
+                end;
+            }
+            action(CreateSalesInvoice)
+            {
+                Caption = 'Create Sales Invoice';
+                ApplicationArea = All;
+                Promoted = true;
+                PromotedCategory = Process;
+                PromotedIsBig = true;
+                PromotedOnly = true;
+                Image = "Invoicing-MDL-New";
+
+                trigger OnAction()
+                var
+                    RentalInvoicingMgt: Codeunit "Rental Invoicing Management";
+                begin
+                    RentalInvoicingMgt.CreateAndPostSalesInvoice(Rec);
                 end;
             }
         }

@@ -401,6 +401,11 @@ table 50102 "Rental"
             Caption = 'Dispatcher Name';
             Editable = false;
         }
+        field(230; "Customer No."; Code[20])
+        {
+            Caption = 'Customer No.';
+            TableRelation = Customer."No.";
+        }
     }
 
     keys

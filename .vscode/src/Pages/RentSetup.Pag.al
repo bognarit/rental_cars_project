@@ -10,9 +10,9 @@ page 50107 "Rent Setup"
     {
         area(Content)
         {
-            group(General)
+            group(NumberSeries)
             {
-                Caption = 'General';
+                Caption = 'Number Series';
                 Editable = IsAdminEditable;
 
                 field("Car List No. Series"; Rec."Car List No. Series")
@@ -35,11 +35,33 @@ page 50107 "Rent Setup"
                     ApplicationArea = All;
                     Importance = Promoted;
                 }
+            }
+            group(Emails)
+            {
+                Caption = 'Emails';
+
                 field("Company Email"; Rec."Company Email")
                 {
                     ApplicationArea = All;
                 }
                 field("Service Email"; Rec."Service Email")
+                {
+                    ApplicationArea = All;
+                }
+            }
+            group(Invoicing)
+            {
+                Caption = 'Invoicing';
+
+                field("Rental Revenue Account"; Rec."Rental Revenue Account")
+                {
+                    ApplicationArea = All;
+                }
+                field("Insurance Revenue Account"; Rec."Insurance Revenue Account")
+                {
+                    ApplicationArea = All;
+                }
+                field("Damage Revenue Account"; Rec."Damage Revenue Account")
                 {
                     ApplicationArea = All;
                 }
