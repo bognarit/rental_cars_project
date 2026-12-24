@@ -2,14 +2,35 @@ codeunit 50110 "Rental Invoicing Management"
 {
     procedure CreateAndPostSalesInvoice(var Rental: Record Rental)
     var
+        PostedSalesInvHeader: Record "Sales Invoice Header";
+        RentalDayCost: Decimal;
         RentSetup: Record "Rent Setup";
         SalesHeader: Record "Sales Header";
+        Service: Record Service;
     begin
+        if Rental."Posted Sales Invoice No." <> '' then
+            Error('Sales invoice %1 has already been posted for this rental.', Rental."Posted Sales Invoice No.");
+
+        if (Rental."Previous Damages" = true) or (Rental."New Damages" = true) and (Rental."Service Status" <> Rental."Service Status"::Repaired) then
+            Error('Rental %1 cannot be invoiced until the vehicle service is completed.', Rental."No.");
+
         Rental.TestField("Customer No.");
+        if Rental."Rental Day(s)" <= 0 then
+            Error('Rental days must be greater than zero.');
 
         RentSetup.Get();
         RentSetup.TestField("Rental Revenue Account");
 
+        // 1. Károkozási szerviz ellenőrzése és összegzése még a számla létrehozása előtt
+        Service.SetRange("Rental No.", Rental."No.");
+        Service.SetRange("Service Reason", Service."Service Reason"::"Repair / Damage");
+        if Service.FindSet() then
+            repeat
+                if Service.Status <> Service.Status::Repaired then
+                    Error('Service %1 must be completed before invoicing.', Service."Service No.");
+            until Service.Next() = 0;
+
+        // 2. Számlafej létrehozása
         SalesHeader.Init();
         SalesHeader."Document Type" := SalesHeader."Document Type"::Invoice;
         SalesHeader.Insert(true);
@@ -17,9 +38,27 @@ codeunit 50110 "Rental Invoicing Management"
         SalesHeader.Validate("Sell-to Customer No.", Rental."Customer No.");
         SalesHeader.Modify(true);
 
-        CreateSalesLine(SalesHeader, 10000, RentSetup."Rental Revenue Account", 'Car Rental', Rental."Rental Day(s)", 60);
+        // 3. Számlasorok létrehozása egymás után (10000, 20000, 30000)
+        RentalDayCost := Rental."Rental Day(s) Cost" / Rental."Rental Day(s)";
+        CreateSalesLine(SalesHeader, 10000, RentSetup."Rental Revenue Account", 'Car Rental', Rental."Rental Day(s)", RentalDayCost);
 
-        Page.Run(Page::"Sales Invoice", SalesHeader);
+        if Rental."Car Insurance Cost" > 0 then begin
+            RentSetup.TestField("Insurance Revenue Account");
+            CreateSalesLine(SalesHeader, 20000, RentSetup."Insurance Revenue Account", 'Insurance', 1, Rental."Car Insurance Cost");
+        end;
+
+        if Rental."Repair Costs" > 0 then begin
+            RentSetup.TestField("Damage Revenue Account");
+            CreateSalesLine(SalesHeader, 30000, RentSetup."Damage Revenue Account", 'Damage Repair', 1, Rental."Repair Costs");
+        end;
+
+        Codeunit.Run(Codeunit::"Sales-Post", SalesHeader);
+
+        Rental."Posted Sales Invoice No." := SalesHeader."Last Posting No.";
+        Rental.Modify(true);
+
+        if PostedSalesInvHeader.Get(Rental."Posted Sales Invoice No.") then
+            Page.Run(Page::"Posted Sales Invoice", PostedSalesInvHeader);
     end;
 
     local procedure CreateSalesLine(SalesHeader: Record "Sales Header"; LineNo: Integer; AccountNo: Code[20]; DescriptionTxt: Text; Qty: Decimal; UnitPrice: Decimal)

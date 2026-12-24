@@ -728,6 +728,11 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Table Rental - Field Post Code - Property Caption</note>
         </trans-unit>
+        <trans-unit id="Table 2513429772 - Field 1094616889 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Posted Sales Invoice No.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Rental - Field Posted Sales Invoice No. - Property Caption</note>
+        </trans-unit>
         <trans-unit id="Table 2513429772 - Field 3733275300 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Previous Damage Details</source>
           <note from="Developer" annotates="general" priority="2"></note>

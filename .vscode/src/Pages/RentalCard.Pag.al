@@ -258,6 +258,11 @@ page 50103 "Rental Card"
                     Editable = false;
                     Style = Strong;
                 }
+                field("Posted Sales Invoice No."; Rec."Posted Sales Invoice No.")
+                {
+                    ApplicationArea = All;
+                    Editable = false;
+                }
                 field("Total Cost"; Rec."Total Cost")
                 {
                     ApplicationArea = All;
@@ -537,6 +542,7 @@ page 50103 "Rental Card"
                 PromotedIsBig = true;
                 PromotedOnly = true;
                 Image = "Invoicing-MDL-New";
+                Enabled = (Rec."Rental Status" = Rec."Rental Status"::Returned) and (Rec."Posted Sales Invoice No." = '');
 
                 trigger OnAction()
                 var

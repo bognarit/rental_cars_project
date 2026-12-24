@@ -406,6 +406,12 @@ table 50102 "Rental"
             Caption = 'Customer No.';
             TableRelation = Customer."No.";
         }
+        field(235; "Posted Sales Invoice No."; Code[20])
+        {
+            Caption = 'Posted Sales Invoice No.';
+            TableRelation = "Sales Invoice Header"."No.";
+        }
+
     }
 
     keys
