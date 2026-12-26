@@ -65,6 +65,7 @@ page 50123 "New Rental Wizard"
                             if RenterNo <> '' then begin
                                 Renter.Get(RenterNo);
                                 RenterName := Renter."Renter Name";
+                                CustomerNo := Renter."Customer No.";
                             end;
                         end;
                     }
@@ -72,6 +73,12 @@ page 50123 "New Rental Wizard"
                     {
                         ApplicationArea = All;
                         Caption = 'Renter Name';
+                        Editable = false;
+                    }
+                    field(CustomerNo; CustomerNo)
+                    {
+                        ApplicationArea = All;
+                        Caption = 'Customer No.';
                         Editable = false;
                     }
                 }
@@ -349,6 +356,7 @@ page 50123 "New Rental Wizard"
         DispatcherName: Text[100];
         RenterNo: Code[20];
         RenterName: Text[50];
+        CustomerNo: Code[20];
         CarNo: Code[20];
         RegistrationNo: Text[50];
         FromDate: Date;

@@ -599,7 +599,7 @@
         </trans-unit>
         <trans-unit id="Table 3939478382 - Field 603129971 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Insurance Revenue Account</source>
-          <targe>Versicherungserlöskonto</target>
+          <target>Versicherungserlöskonto</target>
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Table Rent Setup - Field Insurance Revenue Account - Property Caption</note>
         </trans-unit>
@@ -873,6 +873,12 @@
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Table Rental - Field Post Code - Property Caption</note>
         </trans-unit>
+        <trans-unit id="Table 2513429772 - Field 1094616889 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Posted Sales Invoice No.</source>
+          <target>Geb. Verkaufsrechnungsnr.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Rental - Field Posted Sales Invoice No. - Property Caption</note>
+        </trans-unit>
         <trans-unit id="Table 2513429772 - Field 3733275300 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Previous Damage Details</source>
           <target>Details des früheren Schadens</target>
@@ -1022,6 +1028,12 @@
           <target>Länder-/Regionscode</target>
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Table Renter - Field Country/Region Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2626893078 - Field 4190130733 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Customer No.</source>
+          <target>Kundennr.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Renter - Field Customer No. - Property Caption</note>
         </trans-unit>
         <trans-unit id="Table 2626893078 - Field 1285973296 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 2626893078">
           <source>Email</source>
@@ -1358,6 +1370,30 @@
           <target>Service abgeschlossen – %1 (%2 / %3)</target>
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Email Management - NamedType Subject002Txt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2748129377 - NamedType 2316870939" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Sales invoice %1 has already been posted for this rental.</source>
+          <target>Die Verkaufsrechnung %1 wurde für diese Vermietung bereits gebucht.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Rental Invoicing Management - NamedType Text001Err</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2748129377 - NamedType 1858590414" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Rental %1 cannot be invoiced until the vehicle service is completed.</source>
+          <target>Die Vermietung %1 kann erst fakturiert werden, wenn der Fahrzeugservice abgeschlossen ist.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Rental Invoicing Management - NamedType Text002Err</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2748129377 - NamedType 672156893" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Rental days must be greater than zero.</source>
+          <target>Die Miettage müssen größer als null sein.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Rental Invoicing Management - NamedType Text003Err</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2748129377 - NamedType 956639880" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Service %1 must be completed before invoicing.</source>
+          <target>Der Service %1 muss vor der Fakturierung abgeschlossen sein.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Rental Invoicing Management - NamedType Text004Err</note>
         </trans-unit>
         <trans-unit id="Codeunit 1666565541 - NamedType 3114637384" size-unit="char" translate="yes" xml:space="preserve">
           <source>Are you sure to close the %1 rental?</source>
@@ -1886,6 +1922,12 @@
           <target>Schritt 1: Disponent und Mieter auswählen</target>
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Page New Rental Wizard - Control WelcomeGroup - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1928650609 - Control 3689535207 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Customer No.</source>
+          <target>Kundennr.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page New Rental Wizard - Control CustomerNo - Property Caption</note>
         </trans-unit>
         <trans-unit id="Page 1928650609 - Control 7324748 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Dispatcher Name</source>
@@ -2624,6 +2666,18 @@
           <target>Vermietungsrolle</target>
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">TableExtension Employee Ext - Field Rent Role - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 4190488490 - Field 337187809 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 1192395785">
+          <source>Rental No.</source>
+          <target>Mietnummer</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Sales Header Ext - Field Rental No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 281671065 - Field 337187809 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 809936682">
+          <source>Rental No.</source>
+          <target>Mietnummer</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Sales Invoice Header Ext - Field Rental No. - Property Caption</note>
         </trans-unit>
         <trans-unit id="Profile 3550479092 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Rental Manager</source>

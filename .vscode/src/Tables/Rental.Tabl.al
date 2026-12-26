@@ -34,6 +34,7 @@ table 50102 "Rental"
                     Rec."Renter Name" := Renter."Renter Name";
                     Rec."Contact Person" := Renter."Contact Person";
                     Rec."VAT Registration No." := Renter."VAT Registration No.";
+                    Rec."Customer No." := Renter."Customer No.";
                     Rec.Address := Renter.Address;
                     Rec.City := Renter.City;
                     Rec."Post Code" := Renter."Post Code";

@@ -9,14 +9,14 @@ codeunit 50110 "Rental Invoicing Management"
         Service: Record Service;
     begin
         if Rental."Posted Sales Invoice No." <> '' then
-            Error('Sales invoice %1 has already been posted for this rental.', Rental."Posted Sales Invoice No.");
+            Error(Text001Err, Rental."Posted Sales Invoice No.");
 
         if (Rental."Previous Damages" = true) or (Rental."New Damages" = true) and (Rental."Service Status" <> Rental."Service Status"::Repaired) then
-            Error('Rental %1 cannot be invoiced until the vehicle service is completed.', Rental."No.");
+            Error(Text002Err, Rental."No.");
 
         Rental.TestField("Customer No.");
         if Rental."Rental Day(s)" <= 0 then
-            Error('Rental days must be greater than zero.');
+            Error(Text003Err);
 
         RentSetup.Get();
         RentSetup.TestField("Rental Revenue Account");
@@ -27,7 +27,7 @@ codeunit 50110 "Rental Invoicing Management"
         if Service.FindSet() then
             repeat
                 if Service.Status <> Service.Status::Repaired then
-                    Error('Service %1 must be completed before invoicing.', Service."Service No.");
+                    Error(Text004Err, Service."Service No.");
             until Service.Next() = 0;
 
         // 2. Számlafej létrehozása
@@ -36,6 +36,7 @@ codeunit 50110 "Rental Invoicing Management"
         SalesHeader.Insert(true);
 
         SalesHeader.Validate("Sell-to Customer No.", Rental."Customer No.");
+        SalesHeader."Rental No." := Rental."No.";
         SalesHeader.Modify(true);
 
         // 3. Számlasorok létrehozása egymás után (10000, 20000, 30000)
@@ -76,4 +77,10 @@ codeunit 50110 "Rental Invoicing Management"
         SalesLine.Validate("Unit Price", UnitPrice);
         SalesLine.Insert(true);
     end;
+
+    var
+        Text001Err: Label 'Sales invoice %1 has already been posted for this rental.';
+        Text002Err: Label 'Rental %1 cannot be invoiced until the vehicle service is completed.';
+        Text003Err: Label 'Rental days must be greater than zero.';
+        Text004Err: Label 'Service %1 must be completed before invoicing.';
 }

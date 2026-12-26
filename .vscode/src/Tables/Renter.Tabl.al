@@ -55,7 +55,11 @@ table 50103 "Renter"
         {
             Caption = 'VAT Registration No.';
         }
-
+        field(17; "Customer No."; Code[20])
+        {
+            Caption = 'Customer No.';
+            TableRelation = Customer."No.";
+        }
     }
 
     keys

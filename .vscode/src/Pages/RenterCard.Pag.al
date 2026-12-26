@@ -59,6 +59,10 @@ page 50106 "Renter Card"
                         ApplicationArea = All;
                     }
                 }
+                field("Customer No."; Rec."Customer No.")
+                {
+                    ApplicationArea = All;
+                }
                 field("Address"; Rec."Address")
                 {
                     ApplicationArea = All;

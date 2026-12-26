@@ -4,6 +4,7 @@ page 50103 "Rental Card"
     Caption = 'Rental';
     PageType = Card;
     SourceTable = "Rental";
+    InsertAllowed = false;
     DelayedInsert = true;
 
     layout
@@ -65,7 +66,7 @@ page 50103 "Rental Card"
                 field("Customer No."; Rec."Customer No.")
                 {
                     ApplicationArea = All;
-                    Editable = (Rec.Availability = Rec.Availability::Available) and (Rec."Rental Status" = Rec."Rental Status"::Open);
+                    Editable = false;
                 }
                 group(CompanyDetailsGroup)
                 {
@@ -227,7 +228,7 @@ page 50103 "Rental Card"
                 field("Car Insurance Types"; Rec."Car Insurance Types")
                 {
                     ApplicationArea = All;
-                    Editable = (Rec."Rental Status" = Rec."Rental Status"::Open) and IsFieldEditable;
+                    Editable = (Rec."Rental Status" = Rec."Rental Status"::Open) and (Rec."Car Insurance" = true) and IsFieldEditable;
                 }
                 field("Car Insurance Cost"; Rec."Car Insurance Cost")
                 {
